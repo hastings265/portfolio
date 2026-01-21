@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('1.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.main {
+    margin: auto;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    background: transparent;
+    padding: 10px 20px;
+}
+
+.logo {
+    color: #ff7200;
+    font-size: 35px;
+    font-family: arial;
+    padding-left: 20px;
+    font-weight: bold;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.menu ul li {
+    margin-left: 30px;
+    font-size: 14px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    color: #ff7200
+}
+
+.theme {
+    color: white;
+    font-size: 48px;
+    font-family: arial;
+    padding: 20px;
+    max-width: 600px;
+    margin: 80px;
+    line-height: 1.2;
+    font-size: 2.5rem;
+}
+
+.myself {
+    color: white;
+    font-size: 20px;
+    font-family: arial;
+    padding: 20px;
+    max-width: 600px;
+    margin: 80px;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .theme {
+        font-size: 36px;
+        margin: 40px;
+        font-size: 2rem;
+        text-align: center;
+    }
+    .myself {
+        font-size: 18px;
+        margin: 40px;
+        font-size: 0.9rem;
+        text-align: center;
+    }
+    .navbar {
+        height: 60px;
+        padding: 0 10px;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
